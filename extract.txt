@@ -1,0 +1,7 @@
+import requests
+import json
+
+# Script to fetch chart data and submit
+url = 'https://tds-qa.iitm.ac.in/chart'
+session = requests.Session()
+# Add logic to fetch values and format as required
